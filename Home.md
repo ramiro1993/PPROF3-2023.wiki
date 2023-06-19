@@ -1,4 +1,5 @@
-# Bienvenidos a HealthJourney wiki!
+# Bienvenidos a HealthJourney wiki! ![image](https://github.com/ramiro1993/PPROF3-2023/assets/73407469/f8af3df5-207f-4539-a08a-4d7e1ae819b7)
+
 
 HealthJourney es una aplicación móvil diseñada para facilitar el control y seguimiento de tus atenciones médicas personales. Con HealthJourney, puedes organizar y gestionar de manera eficiente toda tu información médica en un solo lugar.
 
