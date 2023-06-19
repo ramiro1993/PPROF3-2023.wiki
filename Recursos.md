@@ -6,7 +6,11 @@ A continuación se hara una recopilación de todos los recursos utilizados para 
 
 Modificar el logo y nombre que se visualizaban de la app: https://www.youtube.com/watch?v=aUPgYLfl6f0
 
-Crear enlaces a sitios externos https://www.youtube.com/watch?v=RjGH9JXbg4s
+Crear enlaces a sitios externos:
+
+https://www.youtube.com/watch?v=RjGH9JXbg4s
+
+https://www.youtube.com/watch?v=WkcnmUuLbV4
 
 ## Foros y guías
 
