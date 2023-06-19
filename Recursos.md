@@ -30,6 +30,8 @@ Cómo agregar Android App Links https://developer.android.com/studio/write/app-l
 
 Cómo crear una actividad del reproductor de video https://developer.android.com/guide/topics/media-apps/video-app/building-a-video-player-activity?hl=es-419
 
+https://developer.android.com/guide/topics/media/mediaplayer?hl=es-419#java
+
 ## ChatGTP
 
 Se utilizó para corregir errores de código https://chat.openai.com/auth/login
