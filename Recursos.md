@@ -4,7 +4,9 @@ A continuación se hara una recopilación de todos los recursos utilizados para 
 
 ## Videos de YouTube
 
-Se utilizó para modificar el logo y nombre que se visualizaban de la app: https://www.youtube.com/watch?v=aUPgYLfl6f0
+Modificar el logo y nombre que se visualizaban de la app: https://www.youtube.com/watch?v=aUPgYLfl6f0
+
+Crear enlaces a sitios externos https://www.youtube.com/watch?v=RjGH9JXbg4s
 
 ## Foros y guías
 
