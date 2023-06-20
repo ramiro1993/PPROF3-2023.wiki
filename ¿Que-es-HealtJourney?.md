@@ -1,4 +1,4 @@
-## ¿Que es HealtJourney? ![logo](https://github.com/ramiro1993/PPROF3-2023/blob/angie_segundaRama/ProyectoFinal/app/src/main/res/drawable/medical-app%20(3).png?raw=true)
+## ¿Que es HealtJourney? ![logo](https://github.com/ramiro1993/PPROF3-2023/blob/main/ProyectoFinal/app/src/main/res/drawable/logo_app.png?raw=trueProyectoFinal/app/src/main/res/drawable/logo_app.png)
 
 
 HealthJourney es una aplicación móvil diseñada para facilitar el control y seguimiento de tus atenciones médicas personales. Con HealthJourney, puedes organizar y gestionar de manera eficiente toda tu información médica en un solo lugar.
